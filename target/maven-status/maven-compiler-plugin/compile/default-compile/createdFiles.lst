@@ -1,0 +1,7 @@
+spring/itau/demo/model/Transaction.class
+spring/itau/demo/controller/TransactionController.class
+spring/itau/demo/dto/StatisticsResponse.class
+spring/itau/demo/Application.class
+spring/itau/demo/controller/StatisticsController.class
+spring/itau/demo/dto/TransactionRequest.class
+spring/itau/demo/service/TransactionService.class

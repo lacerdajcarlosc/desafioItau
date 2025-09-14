@@ -1,0 +1,7 @@
+/home/ti/Projetos/Java/desafioItau/src/main/java/spring/itau/demo/Application.java
+/home/ti/Projetos/Java/desafioItau/src/main/java/spring/itau/demo/controller/StatisticsController.java
+/home/ti/Projetos/Java/desafioItau/src/main/java/spring/itau/demo/controller/TransactionController.java
+/home/ti/Projetos/Java/desafioItau/src/main/java/spring/itau/demo/dto/StatisticsResponse.java
+/home/ti/Projetos/Java/desafioItau/src/main/java/spring/itau/demo/dto/TransactionRequest.java
+/home/ti/Projetos/Java/desafioItau/src/main/java/spring/itau/demo/model/Transaction.java
+/home/ti/Projetos/Java/desafioItau/src/main/java/spring/itau/demo/service/TransactionService.java
